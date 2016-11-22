@@ -1,5 +1,3 @@
-Welcome to the micropython wiki!
-
 In the `lm32` branch of this repository is a basic port to the litex SoC with
 a lm32 CPU. So far only the litex uart is supported.
 
