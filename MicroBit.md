@@ -1,9 +1,10 @@
 # Building the firmware
-```
+```bash
 $ sudo apt-get install gcc-arm-none-eabi binutils-arm-none-eabi
 $ git clone https://github.com/shenki/micropython/ -b microbit
 $ cd micropython/microbit
 $ make
+```
 
 # Using DAPLINK as a GDB server
 
